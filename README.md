@@ -1,5 +1,5 @@
 # MOTCE
 
-Site bilingue du laboratoire MOTCE de Polytechnique Montréal.
+Anciennes adresses du laboratoire. Les pages redirigent vers [motce.github.io](https://motce.github.io/).
 
-[Français](https://ouldbachir-ieee.github.io/motce-website/fr/) · [English](https://ouldbachir-ieee.github.io/motce-website/en/)
+[Développement du site](https://github.com/MOTCE/motce.github.io)
